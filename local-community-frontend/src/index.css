@@ -1,0 +1,35 @@
+/* 1️⃣ Import Tailwind base, components, and utilities */
+@import "tailwindcss";
+
+/* 2️⃣ Import Google Fonts (Montserrat) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 3️⃣ Define your custom CSS variables */
+:root {
+  --font-montserrat: "Montserrat", sans-serif;
+
+  --background-image-button-gradient: linear-gradient(
+    to right,
+    #7e22ce,
+    #ef4444
+  );
+}
+
+/* 5️⃣ Custom utility classes */
+.bg-button-gradient {
+  background-image: var(--background-image-button-gradient) !important;
+}
+
+/* 6️⃣ Apply your font globally */
+body {
+  font-family: var(--font-montserrat);
+  background-color: #f9fafb; /* light gray for modern look */
+}
+
+/* index.css */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
